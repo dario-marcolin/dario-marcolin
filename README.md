@@ -1,7 +1,7 @@
 <h1 align="center">Dario Marcolin</h1>
 
 <p align="center">
-  <b>AI Engineer · Agentic AI & RAG</b><br>
+  <b>Data Scientist & AI Engineer · Machine Learning, Agentic AI & RAG</b><br>
   MSc Econometrics & Data Science (Aix-Marseille) · MSc Data Analytics (Ca' Foscari Venice)
 </p>
 
@@ -13,12 +13,13 @@
 
 ---
 
-I design **multi-agent LLM pipelines** and **RAG applications** in Python, and I care about the parts that make them hold up:
-structured outputs, evaluation against a baseline, and tests.
+I work where **statistics and machine learning** meet engineering: from econometric and predictive models
+to deep learning, **multi-agent LLM pipelines** and **RAG applications** in Python.
+What I care about is making them hold up: sound validation, evaluation against a baseline, structured outputs and tests.
 Before data science I spent five years as a music producer, delivering 300+ tracks to 100+ clients,
 which is also where the dataset for my MIDI Transformer comes from.
 
-📍 Marseille · 🎯 Looking for a **6-month AI Engineer internship from April 2027**, open to relocation.
+📍 Marseille · 🎯 Looking for a **6-month Data Science / ML / AI Engineering internship from April 2027**, open to relocation.
 
 ## 🚀 Featured projects
 
@@ -71,9 +72,9 @@ plus an automated intake-to-payment flow (Tally, Make.com, Stripe).
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
 </p>
 
-**Focus areas:** agentic AI pipelines · RAG · tool calling · LLM evaluation · prompt engineering · deep learning
+**Focus areas:** machine learning · deep learning · time series · causal & interpretable ML · agentic AI pipelines · RAG · LLM evaluation
 
 ## 📜 Currently
 
 - 🎓 IBM AI Engineering Professional Certificate (in progress): PyTorch, Transformers, RAG and LangChain agents completed
-- 📖 Coursework in Time Series, Advanced ML, Interpretability and Causality in ML
+- 📖 Coursework in Time Series, Non-parametric Econometrics, Predictive Methods, Advanced ML, Interpretability and Causality in ML
